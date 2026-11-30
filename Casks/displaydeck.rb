@@ -4,20 +4,20 @@ cask "displaydeck" do
 
   url "https://github.com/pyxis3-ai/displaydeck/releases/download/v#{version}/DisplayDeck.app.zip"
   name "DisplayDeck"
-  desc "Menu-bar app for total control of your Mac's displays and windows"
+  desc "Menu-bar app for total control of displays and windows"
   homepage "https://github.com/pyxis3-ai/displaydeck"
 
-  depends_on macos: :sonoma
   depends_on arch: :arm64
+  depends_on macos: :sonoma
 
   app "DisplayDeck.app"
 
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/DisplayDeck.app"]
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/DisplayDeck.app"]
   end
 
-  uninstall quit: "com.local.DisplayDeck"
+  uninstall quit:   "com.local.DisplayDeck",
+            delete: ["/Library/DisplayDeck", "/etc/sudoers.d/displaydeck"]
 
   zap trash: "~/Library/Preferences/com.local.DisplayDeck.plist"
 

@@ -28,11 +28,11 @@ brew upgrade --cask displaydeck
 ## Uninstall
 
 ```sh
-brew uninstall --cask displaydeck      # quits the app and removes it
+brew uninstall --cask displaydeck      # quits the app and removes it, its scripting addition and sudoers entry
 brew untap pyxis3-ai/tap                     # optional: remove the tap
 ```
 
-`brew uninstall --cask --zap displaydeck` additionally clears the app's preferences and saved state.
+`brew uninstall --cask --zap displaydeck` also clears the app's preferences.
 
 ## What's in here
 
