@@ -17,7 +17,7 @@ cask "displaydeck" do
   end
 
   uninstall quit:   "com.local.DisplayDeck",
-            delete: ["/Library/DisplayDeck", "/etc/sudoers.d/displaydeck"]
+            delete: ["/Library/DisplayDeck", "/etc/sudoers.d/displaydeck*"]
 
   zap trash: "~/Library/Preferences/com.local.DisplayDeck.plist"
 
