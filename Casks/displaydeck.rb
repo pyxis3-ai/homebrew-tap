@@ -1,6 +1,6 @@
 cask "displaydeck" do
-  version "2.8.22"
-  sha256 "dc30b8b0bbaff92eabeff015cc7222b367cddeddee83520b9b877cee86d6ebf3"
+  version "2.9.0"
+  sha256 "a00fb95ecefccfc3e5b10e20a6f1b275e847e1da27c519ad267ce89c648412f8"
 
   url "https://github.com/pyxis3-ai/displaydeck/releases/download/v#{version}/DisplayDeck.app.zip"
   name "DisplayDeck"
